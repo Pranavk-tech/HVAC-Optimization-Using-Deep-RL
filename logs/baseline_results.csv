@@ -1,0 +1,41 @@
+total_energy_kwh,total_cost,total_comfort_violation,avg_comfort_violation,pct_time_comfortable,pct_good,pct_wasteful,pct_risky,controller,weather,day
+48.0,9.120000000000001,0.0,0.0,100.0,0.0,0.0,0.0,Rule-Based Thermostat,synthetic,1000
+48.0,9.120000000000001,0.0,0.0,100.0,0.0,0.0,0.0,Rule-Based Thermostat,shifted-weather,1000
+36.0,6.84,0.0,0.0,100.0,0.0,0.0,0.0,Scheduled Thermostat (BMS-style),synthetic,1000
+36.0,6.84,0.0,0.0,100.0,0.0,0.0,0.0,Scheduled Thermostat (BMS-style),shifted-weather,1000
+48.0,9.120000000000001,0.0,0.0,100.0,0.0,0.0,0.0,Rule-Based Thermostat,synthetic,1001
+48.0,9.120000000000001,0.0,0.0,100.0,0.0,0.0,0.0,Rule-Based Thermostat,shifted-weather,1001
+36.875,7.119999999999999,0.0,0.0,100.0,0.0,0.0,0.0,Scheduled Thermostat (BMS-style),synthetic,1001
+36.0,6.84,0.0,0.0,100.0,0.0,0.0,0.0,Scheduled Thermostat (BMS-style),shifted-weather,1001
+48.0,9.120000000000001,0.0,0.0,100.0,0.0,0.0,0.0,Rule-Based Thermostat,synthetic,1002
+48.0,9.120000000000001,0.0,0.0,100.0,0.0,0.0,0.0,Rule-Based Thermostat,shifted-weather,1002
+36.0,6.84,0.0,0.0,100.0,0.0,0.0,0.0,Scheduled Thermostat (BMS-style),synthetic,1002
+36.0,6.84,0.0,0.0,100.0,0.0,0.0,0.0,Scheduled Thermostat (BMS-style),shifted-weather,1002
+48.0,9.120000000000001,0.0,0.0,100.0,0.0,0.0,0.0,Rule-Based Thermostat,synthetic,1003
+48.0,9.120000000000001,0.0,0.0,100.0,0.0,0.0,0.0,Rule-Based Thermostat,shifted-weather,1003
+36.0,6.84,0.0,0.0,100.0,0.0,0.0,0.0,Scheduled Thermostat (BMS-style),synthetic,1003
+36.0,6.84,0.0,0.0,100.0,0.0,0.0,0.0,Scheduled Thermostat (BMS-style),shifted-weather,1003
+48.0,9.120000000000001,0.0,0.0,100.0,0.0,0.0,0.0,Rule-Based Thermostat,synthetic,1004
+48.0,9.120000000000001,0.0,0.0,100.0,0.0,0.0,0.0,Rule-Based Thermostat,shifted-weather,1004
+36.0,6.84,0.0,0.0,100.0,0.0,0.0,0.0,Scheduled Thermostat (BMS-style),synthetic,1004
+36.0,6.84,0.0,0.0,100.0,0.0,0.0,0.0,Scheduled Thermostat (BMS-style),shifted-weather,1004
+48.0,9.120000000000001,0.0,0.0,100.0,0.0,0.0,0.0,Rule-Based Thermostat,synthetic,1005
+48.0,9.120000000000001,0.0,0.0,100.0,0.0,0.0,0.0,Rule-Based Thermostat,shifted-weather,1005
+36.0,6.84,0.0,0.0,100.0,0.0,0.0,0.0,Scheduled Thermostat (BMS-style),synthetic,1005
+36.0,6.84,0.0,0.0,100.0,0.0,0.0,0.0,Scheduled Thermostat (BMS-style),shifted-weather,1005
+48.0,9.120000000000001,0.0,0.0,100.0,0.0,0.0,0.0,Rule-Based Thermostat,synthetic,1006
+48.0,9.120000000000001,0.0,0.0,100.0,0.0,0.0,0.0,Rule-Based Thermostat,shifted-weather,1006
+36.875,6.9975000000000005,0.0,0.0,100.0,0.0,0.0,0.0,Scheduled Thermostat (BMS-style),synthetic,1006
+36.0,6.84,0.0,0.0,100.0,0.0,0.0,0.0,Scheduled Thermostat (BMS-style),shifted-weather,1006
+48.0,9.120000000000001,0.0,0.0,100.0,0.0,0.0,0.0,Rule-Based Thermostat,synthetic,1007
+48.0,9.120000000000001,0.0,0.0,100.0,0.0,0.0,0.0,Rule-Based Thermostat,shifted-weather,1007
+36.875,7.119999999999999,0.0,0.0,100.0,0.0,0.0,0.0,Scheduled Thermostat (BMS-style),synthetic,1007
+36.0,6.84,0.0,0.0,100.0,0.0,0.0,0.0,Scheduled Thermostat (BMS-style),shifted-weather,1007
+48.0,9.120000000000001,0.0,0.0,100.0,0.0,0.0,0.0,Rule-Based Thermostat,synthetic,1008
+48.0,9.120000000000001,0.0,0.0,100.0,0.0,0.0,0.0,Rule-Based Thermostat,shifted-weather,1008
+36.0,6.84,0.0,0.0,100.0,0.0,0.0,0.0,Scheduled Thermostat (BMS-style),synthetic,1008
+36.0,6.84,0.0,0.0,100.0,0.0,0.0,0.0,Scheduled Thermostat (BMS-style),shifted-weather,1008
+48.0,9.120000000000001,0.0,0.0,100.0,0.0,0.0,0.0,Rule-Based Thermostat,synthetic,1009
+48.0,9.120000000000001,0.0,0.0,100.0,0.0,0.0,0.0,Rule-Based Thermostat,shifted-weather,1009
+36.0,6.84,0.0,0.0,100.0,0.0,0.0,0.0,Scheduled Thermostat (BMS-style),synthetic,1009
+36.0,6.84,0.0,0.0,100.0,0.0,0.0,0.0,Scheduled Thermostat (BMS-style),shifted-weather,1009
